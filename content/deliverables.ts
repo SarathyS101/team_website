@@ -154,4 +154,10 @@ export const deliverables: readonly Deliverable[] = [
     href: site.repoUrl,
     note: "LieOptics project source code.",
   },
+  {
+    name: "Ethics 2",
+    dueDate: "2026-12-05",
+    status: "Submitted",
+    href: "/assignments/ethics-2-team-conclusions.pdf",
+  },
 ];
