@@ -19,4 +19,9 @@ export const assignments: readonly Assignment[] = [
     href: "/assignments/ethics-1-team-conclusions.pdf",
     note: "Team conclusions on three unethical software systems: the Boeing 737 MAX MCAS, Volkswagen's emissions software, and Facebook / Cambridge Analytica data harvesting.",
   },
+  {
+    label: "Ethics 2",
+    href: "/assignments/ethics-2-team-conclusions.pdf",
+    note: "Revised analysis applying the class ethics decks to the Boeing 737 MAX MCAS and Apple's Batterygate.",
+  },
 ];
