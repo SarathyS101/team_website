@@ -37,6 +37,8 @@ marked `○ (Static)` in the output.
 | 6. Journal of Meetings and Decisions | `content/journal.ts` |
 | 7. Related Links | `content/links.ts` |
 | 8. Deliverables Repository | `content/deliverables.ts` |
+| D4 user and administrator manual | `content/userManual.ts` (rendered at `/user-manual`) |
+| Client acceptance testing outcome | `content/clientAcceptance.ts` (rendered on `/deliverables`) |
 | Assignments (links to written work) | `content/assignments.ts` |
 | Team name, semester, repo URL, "last updated" | `content/site.ts` |
 

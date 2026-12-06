@@ -130,13 +130,16 @@ export const deliverables: readonly Deliverable[] = [
   {
     name: "Client acceptance testing",
     dueDate: "2026-11-17",
-    status: "Not started",
+    status: "Submitted",
+    href: "/deliverables#client-acceptance-testing",
+    note: "The client has tested the software and confirmed that it works according to plan. We updated the user manual to make it more intuitive in response to the client's wishes.",
   },
   {
     name: "D4. User manual",
     dueDate: "2026-11-30",
-    status: "Not started",
-    note: "TODO: date is the team's internal target; confirm against the course page. A draft already exists inside the documentation plan; this is the expanded, standalone version shipped with D5.",
+    status: "Submitted",
+    href: "/user-manual",
+    note: "Standalone user and administrator manual, reviewed against the application branch. Includes the documentation plan, quick start, task guides, installation, maintenance, and troubleshooting; revised for clarity in response to client feedback.",
   },
   {
     name: "Client hand-off plan",

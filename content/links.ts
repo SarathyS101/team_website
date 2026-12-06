@@ -55,6 +55,11 @@ export const linkGroups: readonly LinkGroup[] = [
     heading: "Technology & documentation",
     links: [
       {
+        label: "LieOptics user and administrator manual (D4)",
+        href: "/user-manual",
+        note: "Quick start, user workflows, installation, maintenance, and troubleshooting, revised from client feedback.",
+      },
+      {
         label: "Next.js documentation",
         href: "https://nextjs.org/docs",
         note: "Framework powering this website.",

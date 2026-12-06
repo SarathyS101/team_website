@@ -1,5 +1,12 @@
 # Documentation Plan — LieOptics Desktop
 
+> Delivery update (2026-12-06): the standalone [D4 user and administrator manual](https://teamc-alpha.vercel.app/user-manual)
+> now includes the public documentation plan and guidance checked against the application branch.
+> The team reports that the client tested the software and confirmed it works according to plan;
+> the manual was revised to make it more intuitive in response to the client's wishes.
+> The planning text and draft content below are preserved as the earlier plan; use the standalone
+> manual for current UI, project-file, and platform instructions.
+
 > Internal planning document for the course instructor and coach. Not published on the public site and not shared with the client.
 
 Team 17 (Team C), COMP 523. This is a plan, for the instructor and coach — it describes what
