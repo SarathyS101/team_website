@@ -36,6 +36,86 @@ export type JournalEntry = {
 /** Newest first is conventional here, but the page sorts regardless. */
 export const entries: readonly JournalEntry[] = [
   {
+    date: "2026-12-03",
+    type: "Client",
+    title: "Client Meeting: Application Demo & User Guide Feedback",
+    attendees: [
+      "Sarathy Selvam",
+      "Avi Patel",
+      "Lakshin Ganesha",
+      "Sushant Potu",
+      "Haosheng Shi",
+    ],
+    topics: [
+      "Demonstrated the application to the client and walked through how its features work.",
+      "The client liked the functionality demonstrated and requested a clearer guide to using the app and running analysis.",
+    ],
+    decisions: [
+      "Keep the demonstrated functionality and improve the user guide to make the workflow easier to follow.",
+      "Updated the guide immediately after the meeting in response to the client's feedback.",
+    ],
+    actionItems: [
+      {
+        owner: "All team members",
+        task: "Completed after the meeting: revised the user guide with clearer instructions for using the application and running analysis.",
+      },
+    ],
+  },
+  {
+    date: "2026-12-01",
+    type: "Manager",
+    title: "Mentor Meeting: Linux Support, Layout Refresh & Analysis Import",
+    attendees: [
+      "Sarathy Selvam",
+      "Avi Patel",
+      "Lakshin Ganesha",
+      "Sushant Potu",
+      "Louie (Faculty Mentor)",
+    ],
+    topics: [
+      "Demonstrated the Linux support requested by Louie at the November 17 meeting.",
+      "Showed the refreshed layout and interface changes made in response to his earlier feedback.",
+      "Louie identified that exported analysis could not be imported back into the application.",
+    ],
+    decisions: [
+      "Retain Linux support and the refreshed layout as part of the final application.",
+      "Support reopening exported analysis; the team promptly implemented a fix following the feedback.",
+    ],
+    actionItems: [
+      {
+        owner: "All team members",
+        task: "Completed following the review: added the ability to import exported analysis back into the application.",
+      },
+    ],
+  },
+  {
+    date: "2026-11-17",
+    type: "Manager",
+    title: "Mentor Meeting: Release Pipeline & Ray Layout Feedback",
+    attendees: [
+      "Sarathy Selvam",
+      "Avi Patel",
+      "Lakshin Ganesha",
+      "Sushant Potu",
+      "Louie (Faculty Mentor)",
+    ],
+    topics: [
+      "Demonstrated application readiness across three platform builds using the new GitHub Actions release pipeline.",
+      "Louie requested ray layout fixes and UI/UX refinements, highlighting aspects of the first prototype that he preferred to the current interface.",
+      "Discussed Louie's request to add Linux support.",
+    ],
+    decisions: [
+      "Add Linux support to the release workflow.",
+      "Fix the ray layout and refresh the interface using the preferred elements of the first prototype.",
+    ],
+    actionItems: [
+      {
+        owner: "All team members",
+        task: "Add Linux support, address the ray layout issues, and implement the requested UI/UX changes for the next mentor review.",
+      },
+    ],
+  },
+  {
     date: "2026-11-10",
     type: "Manager",
     title: "Mentor Meeting: Deliverables & Product Progress",

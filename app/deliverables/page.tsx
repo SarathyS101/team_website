@@ -1,7 +1,9 @@
 import type { Metadata } from "next";
-import { Badge } from "@/components/Card";
+import { Badge, Card } from "@/components/Card";
 import { DataTable } from "@/components/DataTable";
 import { PageHeader } from "@/components/PageHeader";
+import { Section } from "@/components/Section";
+import { clientAcceptance } from "@/content/clientAcceptance";
 import { deliverables } from "@/content/deliverables";
 import { site } from "@/content/site";
 import { byDateAscending, formatDate } from "@/lib/format";
@@ -84,6 +86,18 @@ export default function DeliverablesPage() {
           </a>
           .
         </p>
+
+        <Section id={clientAcceptance.id} title={clientAcceptance.title} lead={clientAcceptance.lead}>
+          <Card>
+            <h3 className="text-lg font-semibold">{clientAcceptance.outcomeTitle}</h3>
+            {clientAcceptance.paragraphs.map((paragraph) => (
+              <p key={paragraph} className="mt-3">{paragraph}</p>
+            ))}
+            <a href={clientAcceptance.manualHref} className="mt-4 inline-block text-accent-strong hover:underline">
+              {clientAcceptance.manualLabel}
+            </a>
+          </Card>
+        </Section>
       </div>
     </>
   );

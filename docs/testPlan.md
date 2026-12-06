@@ -131,10 +131,14 @@ and aberration-order-filter bugs were caught and fixed the same way in `20f546c`
 This happens continuously, tied to the weekly PPP cadence on the team website, not as a single
 end-of-semester event.
 
-**Client acceptance testing**: the client (Haosheng Shi) tests the packaged installer against
-the workflow agreed on 9/17 (define a lens system, run analysis, view results, run
-optimization), scheduled around the course's client acceptance testing date (11/17). TODO: lock
-in the exact date/time with the client once a release build is ready.
+**Client acceptance testing — completed**: the team reports that the client (Haosheng Shi)
+has tested the software and confirmed that it works according to plan. The planned acceptance
+workflow was to define a lens system, run analysis, view results, and run optimization.
+At the client's request, the user manual was updated to make it more intuitive, with a
+quick start, current button names, expected results, and separate administrator instructions.
+The revised [D4 user and administrator manual](https://teamc-alpha.vercel.app/user-manual)
+is linked from the website's Deliverables page. The exact test date, platform, and individual
+case results are not recorded here.
 
 ### Error conditions and data-specific test cases
 
