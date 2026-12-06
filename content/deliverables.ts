@@ -155,6 +155,18 @@ export const deliverables: readonly Deliverable[] = [
     note: "LieOptics project source code.",
   },
   {
+    name: "Final Presentation Video",
+    dueDate: "2026-12-05",
+    status: "Submitted",
+    href: "https://drive.google.com/file/d/1KOxDNiL2pctRF3Q28UMexrqU",
+  },
+  {
+    name: "LieOptics Demo Video",
+    dueDate: "2026-12-05",
+    status: "Submitted",
+    href: "https://drive.google.com/file/d/14dI_lZhIwOsOEuI2xMKgZRRfHixgxEof/view?usp=sharing",
+  },
+  {
     name: "Ethics 2",
     dueDate: "2026-12-05",
     status: "Submitted",

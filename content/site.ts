@@ -18,5 +18,5 @@ export const site = {
   repoUrl: "https://github.com/hausenshi/LieOptics",
 
   /** Bump this whenever you update the site. The footer shows it. */
-  lastUpdated: "2026-11-16",
+  lastUpdated: "2026-12-06",
 } as const;
