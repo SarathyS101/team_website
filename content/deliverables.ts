@@ -12,8 +12,6 @@
  * only artifacts that are safe to publish.
  */
 
-import { site } from "@/content/site";
-
 export type DeliverableStatus = "Not started" | "In progress" | "Submitted";
 
 export type Deliverable = {
@@ -151,7 +149,7 @@ export const deliverables: readonly Deliverable[] = [
     name: "D5. Code and final presentation",
     dueDate: "2026-12-05",
     status: "Submitted",
-    href: site.repoUrl,
+    href: "https://github.com/hausenshi/LieOptics/tree/OpticalDesignToolApplication",
     note: "LieOptics project source code.",
   },
   {
