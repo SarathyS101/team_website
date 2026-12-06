@@ -157,15 +157,15 @@ export type PrepTask = {
 };
 
 export const prepTasks: readonly PrepTask[] = [
-  { task: "Confirm speaker assignments and slide order", owner: "All team members", due: "2026-10-03", status: "Not started" },
-  { task: "Draft the slide deck from the outline above", owner: "All team members", due: "2026-10-03", status: "Not started" },
-  { task: "Collect UI mockups or prototype screenshots", owner: "Avi Patel", due: "2026-10-03", status: "Not started" },
-  { task: "Finalize the architecture diagram image for the slide", owner: "Lakshin Ganesha", due: "2026-10-03", status: "Not started" },
-  { task: "Full timed run-through, everyone speaking", owner: "All team members", due: "2026-10-04", status: "Not started" },
-  { task: "Trim to fit; second timed run-through", owner: "All team members", due: "2026-10-04", status: "Not started" },
+  { task: "Confirm speaker assignments and slide order", owner: "All team members", due: "2026-10-03", status: "Done" },
+  { task: "Draft the slide deck from the outline above", owner: "All team members", due: "2026-10-03", status: "Done" },
+  { task: "Collect UI mockups or prototype screenshots", owner: "Avi Patel", due: "2026-10-03", status: "Done" },
+  { task: "Finalize the architecture diagram image for the slide", owner: "Lakshin Ganesha", due: "2026-10-03", status: "Done" },
+  { task: "Full timed run-through, everyone speaking", owner: "All team members", due: "2026-10-04", status: "Done" },
+  { task: "Trim to fit; second timed run-through", owner: "All team members", due: "2026-10-04", status: "Done" },
   { task: "Put the deck online and link it from the team website", owner: "Sushant Potu", due: "2026-10-04", status: "Not started" },
-  { task: "Check projector setup or adapter, open the deck from the web", owner: "Sushant Potu", due: "2026-10-05", status: "Not started" },
-  { task: "Attend every session and listen to other teams", owner: "All team members", due: "2026-10-12", status: "Not started" },
+  { task: "Check projector setup or adapter, open the deck from the web", owner: "Sushant Potu", due: "2026-10-05", status: "Done" },
+  { task: "Attend every session and listen to other teams", owner: "All team members", due: "2026-10-12", status: "Done" },
 ];
 
 export const likelyQuestions: readonly string[] = [

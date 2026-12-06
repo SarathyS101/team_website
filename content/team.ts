@@ -46,14 +46,15 @@ export type Contact = {
 /**
  * Every member is a coder. The role marks where each person's extra
  * responsibility sits — client contact, scheduling, architecture, and so on.
- * TODO: replace all placeholder rows.
  */
 export const members: readonly TeamMember[] = [
   {
     name: "Sarathy Selvam",
     role: "Software Engineer, Tech Lead",
     responsibilities: [
-      "TBD",
+      "Coordinates development and branch management",
+      "Owns infrastructure and the CI/CD and release pipeline",
+      "Writes core application code",
     ],
     email: "sarathy@unc.edu",
     github: "https://github.com/SarathyS101",
@@ -62,29 +63,35 @@ export const members: readonly TeamMember[] = [
     name: "Avi Patel",
     role: "Software Engineer",
     responsibilities: [
-      "TBD",
+      "Acts as project lead and TPM, keeping deadlines on track",
+      "Schedules client meetings and team development sessions",
+      "Writes application code",
     ],
     email: "avipatel@unc.edu",
-    github: "https://github.com/todo2",
+    github: "https://github.com/avi-npatel",
   },
   {
     name: "Lakshin Ganesha",
     role: "Software Engineer",
     responsibilities: [
-      "TBD",
+      "Plans sprint meetings and keeps agendas clean",
+      "Acts as TPM and developer, pushing deadlines",
+      "Builds the frontend UI",
     ],
     email: "lganesha@unc.edu",
-    github: "https://github.com/todo3",
+    github: "https://github.com/LakshinG",
   },
   {
     name: "Sushant Potu",
     role: "Software Engineer",
     alsoRole: ["QA Lead"],
     responsibilities: [
-      "TBD",
+      "Main contact with the course mentor, turning feedback into tasks",
+      "Writes the specification, design, test and hand-off documents",
+      "Owns QA and the packaging and install path",
     ],
     email: "psushant@unc.edu",
-    github: "https://github.com/todo4",
+    github: "https://github.com/SushantPotu",
   },
 ];
 

@@ -24,20 +24,20 @@ export const recurringMeetings: readonly Meeting[] = [
     who: "All team members",
     cadence: "Weekly, Saturdays",
     time: "1:00 PM–8:00 PM ET",
-    location: "TODO: Sitterson Hall, Room TBD",
+    location: "Zoom (virtual; link shared in the team channel)",
   },
   {
     what: "Team standup",
     who: "All team members",
     cadence: "Weekly, Saturdays",
     time: "12:00 PM–12:30 PM ET",
-    location: "TODO: Video call (link in team channel)",
+    location: "Zoom (virtual; link shared in the team channel)",
   },
   {
     what: "Client meeting",
     who: "Client Manager, Project Manager, client",
     cadence: "Biweekly, Thursdays",
     time: "9:00 PM–11:00 PM ET",
-    location: "TODO: Video call (link in team channel)",
+    location: "Zoom (virtual; link shared in the team channel)",
   },
 ];
