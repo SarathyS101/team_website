@@ -156,7 +156,7 @@ export const deliverables: readonly Deliverable[] = [
     name: "Final Presentation Video",
     dueDate: "2026-12-05",
     status: "Submitted",
-    href: "https://drive.google.com/file/d/1KOxDNiL2pctRF3Q28UMexrqU",
+    href: "https://drive.google.com/file/d/1KOxDNiL2pctRF3Q28UMexrqUrywtjoYU/view?usp=sharing",
   },
   {
     name: "LieOptics Demo Video",
