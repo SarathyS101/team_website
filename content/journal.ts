@@ -62,6 +62,24 @@ export const entries: readonly JournalEntry[] = [
     ],
   },
   {
+    date: "2026-12-02",
+    type: "Team",
+    title: "Team Meeting: Ethics 2 Assignment",
+    attendees: [
+      "Sarathy Selvam",
+      "Avi Patel",
+      "Lakshin Ganesha",
+      "Sushant Potu",
+    ],
+    topics: [
+      "Ethics 2 assignment.",
+    ],
+    decisions: [
+      "Finish the Ethics 2 assignment.",
+    ],
+    actionItems: [],
+  },
+  {
     date: "2026-12-01",
     type: "Manager",
     title: "Mentor Meeting: Linux Support, Layout Refresh & Analysis Import",
@@ -195,6 +213,24 @@ export const entries: readonly JournalEntry[] = [
         task: "Complete outstanding submission updates, continue product development, and follow up on client feedback.",
       },
     ],
+  },
+  {
+    date: "2026-10-21",
+    type: "Team",
+    title: "Team Meeting: Ethics 1 Assignment",
+    attendees: [
+      "Sarathy Selvam",
+      "Avi Patel",
+      "Lakshin Ganesha",
+      "Sushant Potu",
+    ],
+    topics: [
+      "Ethics 1 assignment.",
+    ],
+    decisions: [
+      "Finish the Ethics 1 assignment.",
+    ],
+    actionItems: [],
   },
   {
     date: "2026-10-20",
