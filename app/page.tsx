@@ -2,6 +2,8 @@ import Link from "next/link";
 import { Section } from "@/components/Section";
 import { Badge, Card } from "@/components/Card";
 import { DataTable } from "@/components/DataTable";
+import { Downloads } from "@/components/Downloads";
+import { downloads } from "@/content/downloads";
 import { site } from "@/content/site";
 import { project } from "@/content/project";
 import { client, instructors, instructorsSection, members } from "@/content/team";
@@ -32,6 +34,12 @@ export default function Home() {
         <p className="mt-4 max-w-2xl text-lg text-muted">{project.elevatorPitch}</p>
         <div className="mt-7 flex flex-wrap gap-3">
           <a
+            href={downloads.shortcut.href}
+            className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-contrast hover:bg-accent-strong"
+          >
+            {downloads.shortcut.label}
+          </a>
+          <a
             href={teamMailto()}
             className="rounded-md bg-accent px-4 py-2 text-sm font-medium text-accent-contrast hover:bg-accent-strong"
           >
@@ -53,6 +61,8 @@ export default function Home() {
           </a>
         </div>
       </div>
+
+      <Downloads />
 
       {/* ---------------- 1. Project Introduction ---------------- */}
       <Section

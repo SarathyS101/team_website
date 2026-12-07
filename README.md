@@ -30,6 +30,7 @@ marked `○ (Static)` in the output.
 | Required item | File to edit |
 | --- | --- |
 | 1. Project Introduction | `content/project.ts` |
+| Homepage app downloads and local testing instructions | `content/downloads.ts` |
 | Team roles in contact information | `content/team.ts` (`members`) |
 | 3. Contact Information | `content/team.ts` (`members`, `client`, `instructors`) |
 | 4. Schedule of Regular Meetings | `content/schedule.ts` |
