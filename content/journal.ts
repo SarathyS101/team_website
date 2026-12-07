@@ -310,7 +310,6 @@ export const entries: readonly JournalEntry[] = [
       "Build the frontend against mock data first, behind a single API interface, so the team can evaluate the UI direction before standing up a real connection to the Python backend.",
       "Use Conventional Commits as our commit-message style (one of the TA's two allowed options) since it can be checked automatically by a pre-commit hook.",
       "Start as a web app (Vite + React + TypeScript) rather than Electron-first, and add Electron packaging once the UI direction is settled.",
-      "TODO: confirm any additional decisions made at the team meeting.",
     ],
     actionItems: [
       {

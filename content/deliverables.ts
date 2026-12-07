@@ -26,8 +26,7 @@ export type Deliverable = {
 
 /**
  * Names follow the course Deliverables page (D1-D5 plus milestones). Due dates
- * come from the course calendar and the team schedule. TODO: set a row to
- * "Submitted" and add its `href` once the artifact is public.
+ * come from the course calendar.
  */
 export const deliverables: readonly Deliverable[] = [
   {
@@ -67,14 +66,14 @@ export const deliverables: readonly Deliverable[] = [
   },
   {
     name: "Architecture diagram",
-    dueDate: "2026-09-30",
+    dueDate: "2026-10-02",
     status: "Submitted",
     href: "/architecture-diagram",
     note: "Electron/React UI (ours), a thin API layer (ours), and the client's unmodified LieOptics package.",
   },
   {
     name: "System metaphor",
-    dueDate: "2026-09-30",
+    dueDate: "2026-10-02",
     status: "Submitted",
     href: "/system-metaphor",
     note: "The app as an optical bench, with code names that follow the metaphor.",
@@ -102,29 +101,29 @@ export const deliverables: readonly Deliverable[] = [
   },
   {
     name: "Ethics assignment",
-    dueDate: "2026-10-21",
+    dueDate: "2026-10-23",
     status: "Submitted",
     href: "/assignments/ethics-1-team-conclusions.pdf",
   },
   {
     name: "Tech Talk",
-    dueDate: "2026-10-27",
+    dueDate: "2026-10-26",
     status: "Submitted",
     href: "https://drive.google.com/file/d/13N5UOC_FpxV7DHeY76UqVce7zwWqsdSP/view?usp=sharing",
     note: "Presentation slide deck.",
   },
   {
     name: "D3. Test plan",
-    dueDate: "2026-11-10",
+    dueDate: "2026-11-06",
     status: "Submitted",
-    href: "https://github.com/SarathyS101/team_website/blob/docs/test-doc-handoff-plans/docs/testPlan.md",
-    note: "Two-part plan (ideal vs. actual): the real pytest/Vitest suites, CI workflow, packaging smoke tests, environments, test ownership, and error cases. TODO: date is the team's internal target; confirm against the course page.",
+    href: "https://github.com/SarathyS101/team_website/blob/main/docs/testPlan.md",
+    note: "Two-part plan (ideal vs. actual): the real pytest/Vitest suites, CI workflow, packaging smoke tests, environments, test ownership, and error cases.",
   },
   {
     name: "Documentation plan",
-    dueDate: "2026-11-10",
+    dueDate: "2026-11-13",
     status: "Submitted",
-    href: "https://github.com/SarathyS101/team_website/blob/docs/test-doc-handoff-plans/docs/documentationPlan.md",
+    href: "https://github.com/SarathyS101/team_website/blob/main/docs/documentationPlan.md",
     note: "Internal planning document for the instructor/coach, not for the client. User types, drafted user and administrator documentation content, and the video plan.",
   },
   {
@@ -136,21 +135,21 @@ export const deliverables: readonly Deliverable[] = [
   },
   {
     name: "D4. User manual",
-    dueDate: "2026-11-30",
+    dueDate: "2026-12-06",
     status: "Submitted",
     href: "/user-manual",
     note: "Standalone user and administrator manual, reviewed against the application branch. Includes the documentation plan, quick start, task guides, installation, maintenance, and troubleshooting; revised for clarity in response to client feedback.",
   },
   {
     name: "Client hand-off plan",
-    dueDate: "2026-11-30",
+    dueDate: "2026-11-20",
     status: "Submitted",
     href: "https://drive.google.com/file/d/12N76uvcUGz1cfNL9oteLx0wVvZOPWqoD/view?usp=sharing",
     note: "The client handoff guide is available and covers installation, first-run verification, and ongoing maintenance. The handoff appointment is pending confirmation.",
   },
   {
     name: "D5. Code and final presentation",
-    dueDate: "2026-12-05",
+    dueDate: "2026-12-06",
     status: "Submitted",
     href: "https://github.com/hausenshi/LieOptics/tree/OpticalDesignToolApplication",
     note: "LieOptics project source code.",
@@ -169,7 +168,7 @@ export const deliverables: readonly Deliverable[] = [
   },
   {
     name: "Ethics 2",
-    dueDate: "2026-12-05",
+    dueDate: "2026-12-06",
     status: "Submitted",
     href: "/assignments/ethics-2-team-conclusions.pdf",
   },
